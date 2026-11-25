@@ -28,12 +28,16 @@ const outfit = Outfit({
   display: "swap",
 });
 
+
 export const metadata: Metadata = {
   title: "Shipnex - Logistics & Intelligence",
-  description: "ShipNex coordinates routing models that perceive, schedule, sort, and automate cargo transit through global physical networks.",
+  description: "Shipnex coordinates routing models that perceive, schedule, sort, and automate cargo transit through global physical networks.",
   metadataBase: new URL("https://shipnex.vercel.app"),
   icons: {
     icon: "/images/shipnex-box.svg",
+  },
+  verification: {
+    google: "TmeHxJVTlUrDZyQfQsZeJqkvLtAVEjIictUZmQkgKoo",
   },
 };
 
