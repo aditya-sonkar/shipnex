@@ -28,7 +28,6 @@ const outfit = Outfit({
   display: "swap",
 });
 
-
 export const metadata: Metadata = {
   title: "Shipnex - Logistics & Intelligence",
   description: "Shipnex coordinates routing models that perceive, schedule, sort, and automate cargo transit through global physical networks.",
