@@ -135,7 +135,7 @@ function buildMotionTimeline(
             const pt = totalLen > 0 ? motionEl.getPointAtLength(tl.progress() * totalLen) : null;
             onProgress(pt ? { x: pt.x, y: pt.y } : null);
         },
-        scrollTrigger: { trigger: secEl, start: cfg.scrollStart, end: cfg.scrollEnd, scrub: 0.4 },
+        scrollTrigger: { trigger: secEl, start: cfg.scrollStart, end: cfg.scrollEnd, scrub: 0.2 },
     });
 
     const cube = boxEl.querySelector<SVGGElement>(".box-cube");

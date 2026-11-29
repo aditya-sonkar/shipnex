@@ -7,7 +7,7 @@ try {
   const src = "C:/Users/adity/.gemini/antigravity-ide/brain/fdc2f698-0d06-450b-96b5-c8514f429674/shipping_cta_bg_realistic_1782299838341.png";
   const destDir = path.join(process.cwd(), "public");
   const dest = path.join(destDir, "shipping_cta_bg.png");
-  
+
   if (fs.existsSync(src)) {
     if (!fs.existsSync(destDir)) {
       fs.mkdirSync(destDir, { recursive: true });
@@ -27,6 +27,10 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "images.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
       },
     ],
   },
