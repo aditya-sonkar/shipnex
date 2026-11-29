@@ -123,7 +123,7 @@ export default function Benefits() {
                     ))}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-1 lg:order-1 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954181/freight_benefits.jpg"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954181/freight_benefits.jpg"
                             alt="Cargo Delivery"
                             fill
                             loading="lazy"
@@ -134,7 +134,7 @@ export default function Benefits() {
 
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-4 lg:order-6 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954173/flight_benefits.jpg"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954173/flight_benefits.jpg"
                             alt=""
                             fill
                             loading="lazy"

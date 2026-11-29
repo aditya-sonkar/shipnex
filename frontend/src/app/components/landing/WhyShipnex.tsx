@@ -124,7 +124,7 @@ export default function WhyShipnex() {
                     ))}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-1 lg:order-3 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954175/deliveryman.jpg"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954175/deliveryman.jpg"
                             alt="Cargo Delivery"
                             fill
                             loading="lazy"
@@ -135,7 +135,7 @@ export default function WhyShipnex() {
 
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-4 lg:order-4 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954182/railfreight.jpg"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954182/railfreight.jpg"
                             alt=""
                             fill
                             loading="lazy"

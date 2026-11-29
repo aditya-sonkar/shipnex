@@ -6,7 +6,7 @@ export default function CTA() {
     return (
         <section className="relative flex w-full min-h-[460px] sm:min-h-[520px] lg:min-h-[700px] overflow-hidden bg-sky-700 text-white px-4 sm:px-8 md:px-10 lg:px-12">
             <Image
-                src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954176/CTA.jpg"
+                src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954176/CTA.jpg"
                 alt=""
                 fill
                 loading="lazy"

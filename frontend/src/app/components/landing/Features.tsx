@@ -82,7 +82,7 @@ export default function Features() {
                     {/* Truck IMG */}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-1 lg:order-1 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954169/truck_img.webp"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954169/truck_img.webp"
                             alt="Logistics truck"
                             fill
                             loading="lazy"
@@ -155,7 +155,7 @@ export default function Features() {
                     {/* Cargo Handling IMG */}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-4 lg:order-6 col-span-2 lg:col-span-1">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/v1795954169/cargo_freight.png"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954169/cargo_freight.png"
                             alt="Cargo handling"
                             fill
                             loading="lazy"
