@@ -6,10 +6,11 @@ export default function CTA() {
     return (
         <section className="relative flex w-full min-h-[460px] sm:min-h-[520px] lg:min-h-[700px] overflow-hidden bg-sky-700 text-white px-4 sm:px-8 md:px-10 lg:px-12">
             <Image
-                src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954176/CTA.jpg"
-                alt=""
+                src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto:best/v1795954176/CTA.jpg"
+                alt="ShipNex Freight Background"
                 fill
                 loading="lazy"
+                decoding="async"
                 sizes="100vw"
                 className="pointer-events-none origin-top-left scale-[1.45] object-cover object-left-top sm:scale-[1.35] lg:scale-100 lg:object-left-top xl:object-center"
             />

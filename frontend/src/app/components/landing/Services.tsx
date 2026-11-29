@@ -210,9 +210,9 @@ export default function Services() {
         <div>
           <span
             ref={tagRef}
-            className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-500 uppercase"
+            className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-600 uppercase"
           >
-            <span className="h-1.5 w-1.5 bg-neutral-500" />
+            <span className="h-1.5 w-1.5 bg-neutral-600" />
             SERVICES
           </span>
 
@@ -257,7 +257,7 @@ export default function Services() {
                 }
                 className={`grid w-full grid-cols-[38px_1fr_24px] sm:grid-cols-[48px_1fr_24px] md:grid-cols-[64px_1fr_24px] items-start gap-3 sm:gap-4 px-5 text-left md:px-8 ${isActive ? "pt-6 pb-5 md:pt-7 md:pb-6" : "py-6 md:py-7"}`}
               >
-                <span className={`font-dm text-base sm:text-lg md:text-xl font-medium tracking-tight pt-0.5 tabular-nums ${isActive ? "text-neutral-400" : "text-neutral-400"}`}>
+                <span className={`font-dm text-base sm:text-lg md:text-xl font-medium tracking-tight pt-0.5 tabular-nums ${isActive ? "text-neutral-400" : "text-neutral-600"}`}>
                   {service.number}
                 </span>
 
@@ -269,7 +269,7 @@ export default function Services() {
                   <p
                     className={`mt-1 text-sm ${isActive
                       ? "text-neutral-400"
-                      : "text-neutral-500"
+                      : "text-neutral-600"
                       }`}
                   >
                     {service.subtitle}

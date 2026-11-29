@@ -65,9 +65,9 @@ export default function Benefits() {
                     <div>
                         <span
                             ref={tagRef}
-                            className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-500 uppercase"
+                            className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-600 uppercase"
                         >
-                            <span className="h-1.5 w-1.5 bg-neutral-500" />
+                            <span className="h-1.5 w-1.5 bg-neutral-600" />
                             KEY BENEFITS
                         </span>
 
@@ -105,6 +105,7 @@ export default function Benefits() {
                                 <img
                                     src={benefit.icon}
                                     alt=""
+                                    aria-hidden="true"
                                     loading="lazy"
                                     decoding="async"
                                     className="h-3.5 w-3.5 sm:h-4 sm:w-4 object-contain"
@@ -123,10 +124,11 @@ export default function Benefits() {
                     ))}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-1 lg:order-1 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954181/freight_benefits.jpg"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto:best/v1795954181/freight_benefits.jpg"
                             alt="Cargo Delivery"
                             fill
                             loading="lazy"
+                            decoding="async"
                             sizes="(max-width: 1024px) 100vw, 40vw"
                             className="object-cover"
                         />
@@ -134,10 +136,11 @@ export default function Benefits() {
 
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-4 lg:order-6 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954173/flight_benefits.jpg"
-                            alt=""
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto:best/v1795954173/flight_benefits.jpg"
+                            alt="Flight Freight"
                             fill
                             loading="lazy"
+                            decoding="async"
                             sizes="(max-width: 1024px) 100vw, 40vw"
                             className="object-cover"
                         />

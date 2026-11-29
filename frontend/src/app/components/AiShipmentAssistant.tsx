@@ -298,6 +298,7 @@ export default function AiShipmentAssistant({ trackingNumber }: AiShipmentAssist
               <button
                 onClick={handleReset}
                 title="Clear chat"
+                aria-label="Clear chat"
                 className="p-1.5 rounded-md hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-foreground transition-colors"
               >
                 <RotateCcw size={14} />
@@ -306,6 +307,7 @@ export default function AiShipmentAssistant({ trackingNumber }: AiShipmentAssist
               <button
                 onClick={() => setIsExpanded(!isExpanded)}
                 title={isExpanded ? "Collapse" : "Expand"}
+                aria-label={isExpanded ? "Collapse chat" : "Expand chat"}
                 className="p-1.5 rounded-md hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-foreground transition-colors hidden sm:block"
               >
                 {isExpanded ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
@@ -314,6 +316,7 @@ export default function AiShipmentAssistant({ trackingNumber }: AiShipmentAssist
               <button
                 onClick={() => setIsOpen(false)}
                 title="Close"
+                aria-label="Close assistant"
                 className="p-1.5 rounded-md hover:bg-zinc-100 dark:hover:bg-zinc-800 hover:text-foreground transition-colors"
               >
                 <X size={15} />
@@ -410,6 +413,7 @@ export default function AiShipmentAssistant({ trackingNumber }: AiShipmentAssist
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Ask Nexi about your package..."
+                aria-label="Ask Nexi about your package"
                 disabled={loading}
                 className="w-full bg-transparent text-xs text-foreground placeholder-zinc-400 focus:outline-none pr-14"
               />
@@ -424,12 +428,14 @@ export default function AiShipmentAssistant({ trackingNumber }: AiShipmentAssist
                       : "text-zinc-400 hover:text-foreground"
                   }`}
                   title={isListening ? "Listening..." : "Voice input"}
+                  aria-label={isListening ? "Stop voice input" : "Voice input"}
                 >
                   {isListening ? <MicOff size={14} /> : <Mic size={14} />}
                 </button>
 
                 <button
                   type="submit"
+                  aria-label="Send message"
                   disabled={!input.trim() || loading}
                   className="w-6 h-6 rounded-lg bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 disabled:opacity-30 hover:opacity-90 flex items-center justify-center transition-all cursor-pointer disabled:cursor-not-allowed"
                 >

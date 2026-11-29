@@ -56,9 +56,9 @@ export default function FAQ() {
                 <div>
                     <span
                         ref={tagRef}
-                        className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-500 uppercase"
+                        className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-600 uppercase"
                     >
-                        <span className="h-1.5 w-1.5 bg-neutral-500" />
+                        <span className="h-1.5 w-1.5 bg-neutral-600" />
                         FREQUENTLY ASKED QUESTIONS
                     </span>
                 </div>
@@ -97,7 +97,9 @@ export default function FAQ() {
                                     >
                                         <button
                                             type="button"
+                                            id={`faq-btn-${i}`}
                                             aria-expanded={isOpen}
+                                            aria-controls={`faq-answer-${i}`}
                                             onClick={() => setOpenIndex(isOpen ? null : i)}
                                             className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 lg:py-5"
                                         >
@@ -105,14 +107,19 @@ export default function FAQ() {
                                                 {faq.question}
                                             </span>
                                             {isOpen ? (
-                                                <Minus className="h-4 w-4 shrink-0 text-neutral-700" />
+                                                <Minus className="h-4 w-4 shrink-0 text-neutral-700" aria-hidden="true" />
                                             ) : (
-                                                <Plus className="h-4 w-4 shrink-0 text-neutral-700" />
+                                                <Plus className="h-4 w-4 shrink-0 text-neutral-700" aria-hidden="true" />
                                             )}
                                         </button>
-                                        <div className={`grid transition-all duration-300 ease-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
+                                        <div
+                                            id={`faq-answer-${i}`}
+                                            role="region"
+                                            aria-labelledby={`faq-btn-${i}`}
+                                            className={`grid transition-all duration-300 ease-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+                                        >
                                             <div className="overflow-hidden">
-                                                <p className="px-5 pb-4 text-sm lg:text-[clamp(13px,0.75vw+4px,16px)] leading-relaxed text-neutral-500 sm:px-6 sm:pb-5">
+                                                <p className="px-5 pb-4 text-sm lg:text-[clamp(13px,0.75vw+4px,16px)] leading-relaxed text-neutral-600 sm:px-6 sm:pb-5">
                                                     {faq.answer}
                                                 </p>
                                             </div>

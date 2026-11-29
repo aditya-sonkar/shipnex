@@ -167,7 +167,7 @@ export function About() {
                 {/* ── MOBILE LAYOUT (hidden on md+) ── */}
                 <div className="md:hidden">
                     {/* Tag */}
-                    <span className="mb-3.5 flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-neutral-500">
+                    <span className="mb-3.5 flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-neutral-600">
                         <span className="h-1.5 w-1.5 bg-neutral-600" />
                         WHAT WE DO
                     </span>
@@ -204,6 +204,7 @@ export function About() {
                                     <img
                                         src={service.icon}
                                         alt=""
+                                        aria-hidden="true"
                                         className="h-full w-full object-contain"
                                     />
                                 </div>
@@ -232,7 +233,7 @@ export function About() {
                                 >
                                     {m.decimals > 0 ? `0.0${m.suffix}` : `0${m.suffix}`}
                                 </div>
-                                <div className="mt-0.5 text-[10px] text-neutral-500 uppercase tracking-wider">{m.label}</div>
+                                <div className="mt-0.5 text-[10px] text-neutral-600 uppercase tracking-wider">{m.label}</div>
                             </div>
                         ))}
                     </div>
@@ -243,7 +244,7 @@ export function About() {
                     {/* Top Header Row: Left = WHAT WE DO, Right = Editorial Statement Headline */}
                     <div className="grid grid-cols-12 gap-8 items-start mb-5 lg:mb-7">
                         <div className="col-span-4 pt-1">
-                            <span className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-neutral-500">
+                            <span className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-neutral-600">
                                 <span className="h-1.5 w-1.5 bg-neutral-600" />
                                 WHAT WE DO
                             </span>
@@ -271,6 +272,7 @@ export function About() {
                                         <img
                                             src={service.icon}
                                             alt=""
+                                            aria-hidden="true"
                                             className="h-full w-full object-contain"
                                         />
                                     </div>
@@ -298,7 +300,7 @@ export function About() {
                                         >
                                             {m.decimals > 0 ? `0.0${m.suffix}` : `0${m.suffix}`}
                                         </div>
-                                        <div className="mt-0.5 text-[10px] text-neutral-500 uppercase tracking-wider">{m.label}</div>
+                                        <div className="mt-0.5 text-[10px] text-neutral-600 uppercase tracking-wider">{m.label}</div>
                                     </div>
                                 ))}
                             </div>

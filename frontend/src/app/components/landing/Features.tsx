@@ -62,8 +62,8 @@ export default function Features() {
                 {/* Header */}
                 <div className="mb-10 grid grid-cols-1 gap-6 sm:mb-14 sm:gap-8 md:grid-cols-2 lg:mb-20">
                     <div>
-                        <span ref={tagRef} className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-500 uppercase">
-                            <span className="h-1.5 w-1.5 bg-neutral-500" />
+                        <span ref={tagRef} className="mb-4 sm:mb-6 lg:mb-8 flex items-center gap-2 text-xs font-medium tracking-wider text-neutral-600 uppercase">
+                            <span className="h-1.5 w-1.5 bg-neutral-600" />
                             FEATURES
                         </span>
 
@@ -82,10 +82,11 @@ export default function Features() {
                     {/* Truck IMG */}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-1 lg:order-1 col-span-2 lg:col-span-2">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954169/truck_img.webp"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto:best/v1795954169/truck_img.webp"
                             alt="Logistics truck"
                             fill
                             loading="lazy"
+                            decoding="async"
                             sizes="(max-width: 1024px) 100vw, 40vw"
                             className="object-cover"
                         />
@@ -107,6 +108,7 @@ export default function Features() {
                                 <img
                                     src={feature.icon}
                                     alt=""
+                                    aria-hidden="true"
                                     loading="lazy"
                                     decoding="async"
                                     className="h-3.5 w-3.5 sm:h-4 sm:w-4 object-contain"
@@ -142,6 +144,7 @@ export default function Features() {
                                         strokeWidth="1.8"
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
+                                        aria-hidden="true"
                                         className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                                     >
                                         <path d="M7 17 17 7" />
@@ -155,10 +158,11 @@ export default function Features() {
                     {/* Cargo Handling IMG */}
                     <div className="relative aspect-square sm:aspect-[2/1] lg:aspect-auto lg:h-full overflow-hidden order-4 lg:order-6 col-span-2 lg:col-span-1">
                         <Image
-                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto/v1795954169/cargo_freight.png"
+                            src="https://res.cloudinary.com/fqbuycsc/image/upload/f_auto,q_auto:best/v1795954169/cargo_freight.png"
                             alt="Cargo handling"
                             fill
                             loading="lazy"
+                            decoding="async"
                             sizes="(max-width: 1024px) 100vw, 25vw"
                             className="object-cover"
                         />

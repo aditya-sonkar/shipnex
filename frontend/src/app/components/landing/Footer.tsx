@@ -112,9 +112,9 @@ export default function Footer() {
 
                     {/* Services Column */}
                     <div className="col-span-1 flex flex-col gap-2.5 md:col-span-3">
-                        <h3 className="mb-1 text-xs lg:text-[clamp(11px,0.65vw+3px,14px)] font-semibold uppercase tracking-wider text-neutral-900">
+                        <h2 className="mb-1 text-xs lg:text-[clamp(11px,0.65vw+3px,14px)] font-semibold uppercase tracking-wider text-neutral-900">
                             Services
-                        </h3>
+                        </h2>
                         {SERVICE_LINKS.map((item) => (
                             <Link key={item.label} href={item.href} className="text-xs text-neutral-700 transition-colors hover:text-black sm:text-sm lg:text-[clamp(12px,0.7vw+4px,15px)]">
                                 {item.label}
@@ -124,9 +124,9 @@ export default function Footer() {
 
                     {/* Company Column */}
                     <div className="col-span-1 flex flex-col gap-2.5 md:col-span-2">
-                        <h3 className="mb-1 text-xs lg:text-[clamp(11px,0.65vw+3px,14px)] font-semibold uppercase tracking-wider text-neutral-900">
+                        <h2 className="mb-1 text-xs lg:text-[clamp(11px,0.65vw+3px,14px)] font-semibold uppercase tracking-wider text-neutral-900">
                             Company
-                        </h3>
+                        </h2>
                         {COMPANY_LINKS.map((item) => (
                             <Link key={item.label} href={item.href} className="text-xs text-neutral-700 transition-colors hover:text-black sm:text-sm lg:text-[clamp(12px,0.7vw+4px,15px)]">
                                 {item.label}
@@ -136,9 +136,9 @@ export default function Footer() {
 
                     {/* Platform & Support Column */}
                     <div className="col-span-2 flex flex-col gap-2.5 md:col-span-2">
-                        <h3 className="mb-1 text-xs lg:text-[clamp(11px,0.65vw+3px,14px)] font-semibold uppercase tracking-wider text-neutral-900">
+                        <h2 className="mb-1 text-xs lg:text-[clamp(11px,0.65vw+3px,14px)] font-semibold uppercase tracking-wider text-neutral-900">
                             Platform
-                        </h3>
+                        </h2>
                         {PLATFORM_LINKS.map((item) => (
                             <Link key={item.label} href={item.href} className="text-xs text-neutral-700 transition-colors hover:text-black sm:text-sm lg:text-[clamp(12px,0.7vw+4px,15px)]">
                                 {item.label}
